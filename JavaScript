@@ -1,0 +1,46 @@
+/* ==========================================================================
+   INTERATIVIDADE DOS CARDS (SELEÇÃO)
+   ========================================================================== */
+
+// Seleciona todos os cards das etapas do projeto
+const cards = document.querySelectorAll('.container section:nth-child(2) .card');
+
+cards.forEach(card => {
+    // Adiciona um evento de clique para cada card
+    card.addEventListener('click', () => {
+        // Remove a classe de destaque de todos os outros cards antes
+        cards.forEach(c => c.style.border = 'none');
+        
+        // Aplica o destaque azul no card clicado
+        card.style.border = '2px solid #2563eb';
+    });
+});
+
+/* ==========================================================================
+   SIMULADOR DE INSIGHTS DA IA (GERADOR DE DESAFIOS)
+   ========================================================================== */
+
+// Lista de problemas reais para simular o brainstorming da IA
+const desafios = [
+    "Como podemos reduzir o desperdício de alimentos na cantina da escola?",
+    "Como podemos usar a tecnologia para ajudar idosos do bairro a fazerem compras?",
+    "Como incentivar a reciclagem de lixo eletrônico (pilhas, celulares velhos) na comunidade?",
+    "Como criar um sistema de apoio e tutoria entre alunos para diminuir a ansiedade antes das provas?",
+    "Como transformar espaços públicos abandonados do bairro em áreas de lazer verde?"
+];
+
+// Função que escolhe um desafio aleatório e mostra na tela
+function gerarDesafio() {
+    const elementoTexto = document.getElementById('texto-desafio');
+    
+    // Sorteia um índice da nossa lista de desafios
+    const indiceAleatorio = Math.floor(Math.random() * desafios.length);
+    
+    // Atualiza o texto na tela com um efeito simples
+    elementoTexto.style.opacity = 0;
+    
+    setTimeout(() => {
+        elementoTexto.innerText = desafios[indiceAleatorio];
+        elementoTexto.style.opacity = 1;
+    }, 200);
+}

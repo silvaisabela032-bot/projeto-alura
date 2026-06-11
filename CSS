@@ -1,0 +1,106 @@
+/* ==========================================================================
+   VARIÁVEIS E CONFIGURAÇÕES GERAIS
+   ========================================================================== */
+:root {
+    --primary-color: #2563eb;    /* Azul principal */
+    --secondary-color: #1e40af;  /* Azul mais escuro para títulos */
+    --text-color: #333;           /* Cor do texto principal */
+    --bg-color: #f8fafc;         /* Cor de fundo da página */
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+/* ==========================================================================
+   HEADER (CABEÇALHO)
+   ========================================================================== */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-top: 0.5rem;
+}
+
+/* ==========================================================================
+   ESTRUTURA E LAYOUT (CONTAINER & GRID)
+   ========================================================================== */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.section-title {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+    margin-top: 2rem;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+/* ==========================================================================
+   COMPONENTES (CARDS E CAIXAS DE TEXTO)
+   ========================================================================== */
+.card {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 1rem; /* Margem para quando os cards estiverem empilhados */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: var(--secondary-color);
+    margin-top: 0;
+}
+
+.card ul {
+    padding-left: 1.2rem;
+}
+
+.ai-role {
+    background-color: #e0f2fe; /* Fundo azul claro para destacar a IA */
+    padding: 1rem;
+    border-left: 4px solid #0ea5e9;
+    margin-top: 1.5rem;
+    border-radius: 0 8px 8px 0;
+}
+
+/* ==========================================================================
+   FOOTER (RODAPÉ)
+   ========================================================================== */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #1e293b; /* Cinza escuro */
+    color:
